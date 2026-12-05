@@ -18,7 +18,7 @@ Whittaker also raised something I think deserves much more attention: the securi
 
 This is a genuinely hard set of problems. I don't think we get the safety I've been calling for without confronting the privacy costs head on.
 
-Episode links: [Apple](https://lnkd.in/gDCqdeqe) / [Spotify](https://lnkd.in/g55wrKhW) / [YouTube](https://lnkd.in/gqkBf687)
+Episode links: [Apple](https://podcasts.apple.com/ca/podcast/machines-like-us/id1484910273?i=1000754436547) / [Spotify](https://open.spotify.com/episode/6BkWjopdn9MuluCFlpnVX5) / [YouTube](https://www.youtube.com/watch?v=VPhfSnJUt6c)
 
 <div class="youtube-embed">
   <iframe src="https://www.youtube.com/embed/VPhfSnJUt6c" title="In the Wake of Tumbler Ridge, Can We Trade Privacy for Safety? (Meredith Whittaker)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>

@@ -16,4 +16,4 @@ The policy questions that follow are real and unresolved. The Online News Act do
 
 What we are confident about is that the rules governing how AI companies use journalism are being set right now, by default, through inaction. Our contribution is empirical, seeking to make the scale and pattern of that use visible, so the policy debate can proceed on evidence rather than assumption.
 
-The full technical brief and policy memo are [here](https://www.mediatechdemocracy.com/all-work/ai-canadian-journalism-and-paths-for-policy-action).
+The full technical brief and policy memo are [here](https://mediatechdemocracy.com/en/publications/ai-news-audit_2026/).
