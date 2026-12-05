@@ -117,7 +117,7 @@ const journalArticlesPeerReviewed = [
   { text: 'Owen, Taylor. \u201cA Response to Edward Newman: Conspicuously Absent? Why the Secretary-General Used Human Security in All but Name.\u201d St Antony\u2019s International Review. Vol. 1, no. 2, 2005, pp. 37\u201342.', url: 'http://www.jstor.org/stable/26227009' },
   { text: 'Owen, Taylor, and Olav Slaymaker. \u201cToward modeling regionally specific human security using GIS: case study Cambodia.\u201d AMBIO: A Journal of the Human Environment. vol. 34, no. 6, 2005, pp. 445-449.', url: 'https://doi.org/10.1579/0044-7447-34.6.445' },
   { text: 'Owen, Taylor. \u201cHuman Security \u2013 Conflict, Critique and Consensus: Colloquium Remarks and a Proposal for a Threshold-Based Definition.\u201d Security Dialogue. vol. 35, no. 3, 2004. Pp. 373-387.', url: 'https://doi.org/10.1177/0967010604047555' },
-  { text: 'Owen, Taylor. \u201cHuman Security: A New View of Cambodian Vulnerability.\u201d Cambodia Development Review, vol. 7, no. 2, 2003, pp. 9-16.', url: 'https://cdri.org.kh/storage/pdf/cdr03-2e-3_1618198553.pdf' },
+  { text: 'Owen, Taylor. \u201cHuman Insecurity: A New Map of Cambodian Vulnerability.\u201d Cambodia Development Review, vol. 7, no. 2, 2003, pp. 9-16.', url: 'https://cdri.org.kh/storage/pdf/cdr03-2e-3_1618198553.pdf' },
 ]
 
 const journalArticlesNonPeerReviewed = [
