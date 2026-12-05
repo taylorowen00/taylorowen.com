@@ -48,7 +48,7 @@ export default function AboutPage() {
                   The Centre for Media, Technology and Democracy
                 </a>
                 , the Principal Investigator of{' '}
-                <a href="https://www.mediaecosystemobservatory.com/" target="_blank" rel="noopener noreferrer">
+                <a href="https://mediatechdemocracy.com/en/meo/" target="_blank" rel="noopener noreferrer">
                   The Media Ecosystem Observatory
                 </a>
                 , and an Associate Professor at the Max Bell School of Public Policy at McGill University.
@@ -59,6 +59,9 @@ export default function AboutPage() {
                   Machines Like Us
                 </a>{' '}
                 podcast.
+              </p>
+              <p style={{ marginBottom: '16px' }}>
+                His research examines how digital technologies, and increasingly artificial intelligence, are reshaping democracy and how governments should respond. He has served on the Government of Canada&rsquo;s Expert Advisory Group on Online Safety and its AI Strategy Task Force.
               </p>
               <p style={{ marginBottom: '16px' }}>
                 He was previously an Assistant Professor of Digital Media and Global Affairs at the University of British Columbia and the Research Director of Tow Center for Digital Journalism at the Columbia School of Journalism. His Doctorate is from the University of Oxford and he has been a Trudeau and Banting scholar, an Action Canada Fellow and received the 2016 Public Policy Forum Emerging Leader award.
