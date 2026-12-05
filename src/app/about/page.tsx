@@ -82,6 +82,18 @@ export default function AboutPage() {
                 display: 'block',
               }}
             />
+            <img
+              className="about-photo-secondary"
+              src="/images/podcast-studio.jpg"
+              alt="Taylor Owen at the microphone recording Machines Like Us"
+              loading="lazy"
+              style={{
+                width: '100%',
+                borderRadius: '4px',
+                display: 'block',
+                marginTop: '20px',
+              }}
+            />
           </div>
         </div>
       </div>
