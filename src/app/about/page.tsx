@@ -48,7 +48,7 @@ export default function AboutPage() {
                   The Centre for Media, Technology and Democracy
                 </a>
                 , the Principal Investigator of{' '}
-                <a href="https://www.mediaecosystemobservatory.com/" target="_blank" rel="noopener noreferrer">
+                <a href="https://mediatechdemocracy.com/en/meo/" target="_blank" rel="noopener noreferrer">
                   The Media Ecosystem Observatory
                 </a>
                 , and an Associate Professor at the Max Bell School of Public Policy at McGill University.
