@@ -28,7 +28,7 @@ export default function AboutPage() {
               <a href="https://www.theglobeandmail.com/podcasts/machines-like-us/" target="_blank" rel="noopener noreferrer">
                 Machines Like Us
               </a>{' '}
-              podcast.
+              podcast. He has served on the Government of Canada&rsquo;s Expert Advisory Group on Online Safety and its AI Strategy Task Force.
             </p>
 
             <h2 style={{
@@ -59,6 +59,9 @@ export default function AboutPage() {
                   Machines Like Us
                 </a>{' '}
                 podcast.
+              </p>
+              <p style={{ marginBottom: '16px' }}>
+                His research examines how digital technologies, and increasingly artificial intelligence, are reshaping democracy and how governments should respond. He has served on the Government of Canada&rsquo;s Expert Advisory Group on Online Safety and its AI Strategy Task Force.
               </p>
               <p style={{ marginBottom: '16px' }}>
                 He was previously an Assistant Professor of Digital Media and Global Affairs at the University of British Columbia and the Research Director of Tow Center for Digital Journalism at the Columbia School of Journalism. His Doctorate is from the University of Oxford and he has been a Trudeau and Banting scholar, an Action Canada Fellow and received the 2016 Public Policy Forum Emerging Leader award.
