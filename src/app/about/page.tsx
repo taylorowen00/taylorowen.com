@@ -28,7 +28,7 @@ export default function AboutPage() {
               <a href="https://www.theglobeandmail.com/podcasts/machines-like-us/" target="_blank" rel="noopener noreferrer">
                 Machines Like Us
               </a>{' '}
-              podcast. He has served on the Government of Canada&rsquo;s Expert Advisory Group on Online Safety and its AI Strategy Task Force.
+              podcast.
             </p>
 
             <h2 style={{
