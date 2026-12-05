@@ -36,7 +36,7 @@ const essays = [
   { text: '\u201cProgressivism\u2019s End: In Obama, both Americans and Canadians can see the promise of something new.\u201d With David Eaves. The Literary Review of Canada. September 2008.', url: 'https://www.taylorowen.com/s/Progressivisms-End.pdf' },
   { text: '\u201cRattle and Hum: Hello, Baghdad! A Kurdish singer rocks Iraq.\u201d With Emily Paddon. The Walrus Magazine. January 21, 2009.', url: 'https://thewalrus.ca/2009-01-music-2/' },
   { text: '\u201c3D Vision: Can Canada reconcile its defense, diplomacy and development objectives in Afghanistan?\u201d With Patrick Travers. The Walrus Magazine. July 12, 2007.', url: 'https://thewalrus.ca/2007-07-foreign-affairs/' },
-  { text: '\u201cOne Step Closer to an Obama-Ignatieff Continent.\u201d The Prospect Magazine. December 10, 2008.', url: 'https://www.prospectmagazine.co.uk/world/one-step-closer-to-an-obama-ignatieff-continent' },
+  { text: '\u201cOne Step Closer to an Obama-Ignatieff Continent.\u201d The Prospect Magazine. December 10, 2008.', url: 'https://www.prospectmagazine.co.uk/world/58625/one-step-closer-to-an-obama-ignatieff-continent' },
   { text: '\u201cBombs Over Cambodia: New information reveals that Cambodia was bombed far more heavily than previously believed.\u201d With Ben Kiernan. The Walrus Magazine. October 12, 2006.', url: 'https://thewalrus.ca/2006-10-history/' },
 ]
 
@@ -74,27 +74,27 @@ const opinion = [
   { text: '\u201cData governance in the digital age: How Facebook disrupted democracy.\u201d Financial Post. May 25, 2018.', url: 'http://business.financialpost.com/opinion/data-governance-in-the-digital-age-how-facebook-disrupted-democracy' },
   { text: '\u201cThe era of big tech self-governance has come to an end.\u201d The Globe and Mail. April 11, 2018.', url: 'https://www.theglobeandmail.com/opinion/article-the-era-of-big-tech-self-governance-has-come-to-an-end/' },
   { text: '\u201cThe new rules for the internet \u2013 And why deleting Facebook isn\u2019t enough.\u201d With Ben Scott. The Globe and Mail. April 2, 2018.', url: 'https://www.theglobeandmail.com/opinion/article-the-new-rules-for-the-internet-and-why-you-shouldnt-delete-facebook/' },
-  { text: '\u201cSo, the liberal order is in freefall? Not so fast.\u201d With Robert Muggah. The Globe and Mail. January 10, 2018.', url: 'https://www.theglobeandmail.com/opinion/article-so-the-liberal-order-is-in-free-fall-not-so-fast.pdf' },
+  { text: '\u201cSo, the liberal order is in freefall? Not so fast.\u201d With Robert Muggah. The Globe and Mail. January 10, 2018.', url: 'https://igarape.org.br/en/so-the-liberal-order-is-in-free-fall-not-so-fast/' },
   { text: '\u201cIs Facebook a threat to democracy?\u201d The Globe and Mail. October 19, 2017.', url: 'https://www.taylorowen.com/s/Is-Facebook-a-threat-to-democracy.pdf' },
   { text: '\u201c\u2018Fake news 2.0\u2019: A threat to Canada\u2019s democracy.\u201d With Edward Greenspon. The Globe and Mail. May 28, 2017.', url: 'https://www.taylorowen.com/s/Fake-news-20_-A-threat-to-Canadas-democracy.pdf' },
   { text: '\u201cEthics and governance are getting lost in the AI frenzy.\u201d With Mike Ananny. The Globe and Mail. March 30, 2017.', url: 'https://www.taylorowen.com/s/Ethics-and-governance-are-getting-lost-in-the-AI-frenzy.pdf' },
-  { text: '\u201cIt\u2019s time to reform the CBC for the digital age.\u201d With Elizabeth Dubois. Toronto Star. February 1, 2017.', url: 'https://www.thestar.com/opinion/commentary/2017/02/01/its-time-to-reform-the-cbc-for-the-digital-age.html' },
+  { text: '\u201cIt\u2019s time to reform the CBC for the digital age.\u201d With Elizabeth Dubois. Toronto Star. February 1, 2017.', url: 'https://www.thestar.com/opinion/contributors/it-s-time-to-reform-the-cbc-for-the-digital-age/article_28e52e55-e5e3-5f82-8996-29756d9f7406.html' },
   { text: '\u201cWhy the U.S. should but won\u2019t partner with hactivists Anonymous.\u201d San Francisco Chronicle. May 1, 2015.', url: 'https://www.sfgate.com/news/article/Why-the-U-S-should-but-won-t-partner-with-6235020.php' },
   { text: '\u201cWhy governments must embrace the new global digital reality.\u201d The Globe and Mail. April 10, 2015.', url: 'https://www.taylorowen.com/s/Why-governments-must-embrace-the-new-global-digital-reality.pdf' },
-  { text: '\u201cWhat can governments learn from digital disruptors.\u201d World Economic Forum. April 6, 2016.', url: 'https://www.weforum.org/agenda/2016/04/what-can-governments-learn-from-digital-disruptors/' },
+  { text: '\u201cWhat can governments learn from digital disruptors.\u201d World Economic Forum. April 6, 2016.', url: 'https://www.weforum.org/stories/resilience-peace-and-security/what-can-governments-learn-from-digital-disruptors' },
   { text: '\u201cThe promise and peril of digital diplomacy.\u201d The Globe and Mail. January 9, 2015.', url: 'https://www.taylorowen.com/s/The-promise-and-peril-of-digital-diplomacy.pdf' },
-  { text: '\u201cBitcoin is dead\u2014 Long live bitcoin.\u201d Vice News. March 23, 2014.', url: 'https://news.vice.com/article/bitcoin-is-dead-long-live-bitcoin' },
-  { text: '\u201cDecline in Canadian think tanks couldn\u2019t come at a worse time.\u201d With Robert Muggah. Toronto Star. October 9, 2013.', url: 'https://www.thestar.com/opinion/commentary/2013/10/09/decline_in_canadian_think_tanks_couldnt_come_at_worse_time.html' },
+  { text: '\u201cBitcoin is dead\u2014 Long live bitcoin.\u201d Vice News. March 23, 2014.', url: 'https://www.vice.com/en/article/bitcoin-is-dead-long-live-bitcoin/' },
+  { text: '\u201cDecline in Canadian think tanks couldn\u2019t come at a worse time.\u201d With Robert Muggah. Toronto Star. October 9, 2013.', url: 'https://www.thestar.com/opinion/contributors/decline-in-canadian-think-tanks-couldnt-come-at-worse-time/article_ae2a590c-8034-5c2a-9cb4-0a2141afa7ee.html' },
   { text: '\u201cDrones don\u2019t just kill. Their psychological effects are creating enemies.\u201d The Globe and Mail. March 13, 2013.', url: 'https://www.taylorowen.com/s/Drones-dont-just-kill-Their-psychological-effects-are-creating-enemies.pdf' },
   { text: '\u201cWith think tanks on the ropes, Canada is losing its bark and bite.\u201d With Robert Muggah. The Globe and Mail. October 10, 2013.', url: 'https://www.taylorowen.com/s/With-think-tanks-on-the-ropes-Canada-is-losing-its-bark-and-bite.pdf' },
   { text: '\u201cLet a commission, not broadcasters, call the shots.\u201d With Rudyard Griffiths. The Globe and Mail. April 1, 2011.', url: 'https://www.taylorowen.com/s/Let-a-commission-not-broadcasters-call-the-shots.pdf' },
   { text: '\u201cAfghan army: If you build it, who will come?\u201d The Globe and Mail. September 6, 2011.', url: 'https://www.taylorowen.com/s/Afghan-army_-If-you-build-it-who-will-come.pdf' },
-  { text: '\u201cWhy Wikileaks will lead to more secrecy, not less.\u201d Maclean\u2019s Magazine. November 29, 2010.', url: 'https://www.macleans.ca/general/why-wikileaks-will-lead-to-more-secrecy-not-less/' },
+  { text: '\u201cWhy Wikileaks will lead to more secrecy, not less.\u201d Maclean\u2019s Magazine. November 29, 2010.', url: 'https://macleans.ca/general/why-wikileaks-will-lead-to-more-secrecy-not-less/' },
   { text: '\u201cReview: The Canadian Century: Moving out of America\u2019s shadow, by Brian Lee Crowley.\u201d The Globe and Mail. August 10, 2010.', url: 'https://www.taylorowen.com/s/Review_-The-Canadian-Century_-Moving-Out-of-Americas-Shadow-by-Brian-Lee-Crowley.pdf' },
   { text: '\u201cFive reasons British coalition is not a harbinger for Canada.\u201d The Globe and Mail. May 14, 2010.', url: 'https://www.theglobeandmail.com/news/politics/five-reasons-british-coalition-is-not-a-harbinger-for-canada/article4319053/' },
   { text: '\u201cLearning from Britain\u2019s three great debates.\u201d With Rudyard Griffiths. National Post. 1 May 2010.', url: 'http://nationalpost.com/opinion/rudyard-griffiths-and-taylor-owen-learning-from-britains-three-great-debates' },
-  { text: '\u201cHow about real Liberal renewal?\u201d With David Eaves. Toronto Star. November 20, 2008.', url: 'https://www.thestar.com/opinion/2008/11/20/how_about_real_liberal_renewal.html' },
-  { text: '\u201c2011 is a date, not a goal.\u201d With Patrick Travers. Toronto Star. April 5, 2008.', url: 'https://www.thestar.com/opinion/2008/04/05/2011_is_a_date_not_a_goal.html' },
+  { text: '\u201cHow about real Liberal renewal?\u201d With David Eaves. Toronto Star. November 20, 2008.', url: 'https://www.thestar.com/opinion/how-about-real-liberal-renewal/article_a1169d69-a104-53b6-b7a1-3755efcece7f.html' },
+  { text: '\u201c2011 is a date, not a goal.\u201d With Patrick Travers. Toronto Star. April 5, 2008.', url: 'https://www.thestar.com/opinion/2011-is-a-date-not-a-goal/article_cabe6fcc-ccd4-566c-9d26-249d7ce39242.html' },
 ]
 
 const journalArticlesPeerReviewed = [
@@ -111,13 +111,13 @@ const journalArticlesPeerReviewed = [
   { text: 'Travers, Patrick, and Taylor Owen. \u201cBetween Metaphor and Strategy: Canada\u2019s Integrated Approach to Peacebuilding in Afghanistan.\u201d International Journal. Vol. 63, no. 3, 2008, pp. 685-702.', url: 'https://doi.org/10.1177/002070200806300316' },
   { text: 'Owen, Taylor. \u201cThe Critique that Doesn\u2019t Bite: A Response to David Chandler\u2019s \u2018Human Security: The Dog That Didn\u2019t Bark\u2019.\u201d Security Dialogue. Vol. 39, no. 4, 2008, pp. 445-453.', url: 'https://doi.org/10.1177/0967010608094038' },
   { text: 'Benini, Aldo, Taylor Owen and H\u00e5vard Rue. \u201cA Semi-Parametric Spatial Regression Approach to Post-War Human Security: Cambodia 2002-2004.\u201d Asian Journal of Criminology. Vol. 3, no 2, 2008, pp. 139-158.', url: 'https://doi.org/10.1007/s11417-008-9056-1' },
-  { text: 'Liotta, P.H., and Taylor Owen. \u201cWhy Human Security?\u201d Whitehead Journal of Diplomacy and International Relations. Vol. 7, no. 1, 2006, pp. 37-54.', url: 'https://www.taylorowen.com/s/Owen-and-Liotta-Why-Human-Security.pdf' },
-  { text: 'Liotta, P.H., and Taylor Owen. \u201cSense and Symbolism: Europe Takes On Human Security.\u201d Parameters. Vol. 36, no. 3, 2006, pp. 85-102.', url: 'http://ssi.armywarcollege.edu/pubs/parameters/articles/06autumn/liotta.pdf' },
+  { text: 'Liotta, P.H., and Taylor Owen. \u201cWhy Human Security?\u201d Whitehead Journal of Diplomacy and International Relations. Vol. 7, no. 1, 2006, pp. 37-54.', url: 'https://scholarship.shu.edu/diplo_ir/vol7/iss1/5/' },
+  { text: 'Liotta, P.H., and Taylor Owen. \u201cSense and Symbolism: Europe Takes On Human Security.\u201d Parameters. Vol. 36, no. 3, 2006, pp. 85-102.', url: 'https://press.armywarcollege.edu/parameters/vol36/iss3/8/' },
   { text: 'Gleditsch, Nils Petter, et al. \u201cConflicts over Shared Rivers: Resource Wars or Fuzzy Boundaries?\u201d Political Geography. Vol. 25. no. 4, 2006, pp. 361-382.', url: 'https://doi.org/10.1016/j.polgeo.2006.02.004' },
   { text: 'Owen, Taylor. \u201cA Response to Edward Newman: Conspicuously Absent? Why the Secretary-General Used Human Security in All but Name.\u201d St Antony\u2019s International Review. Vol. 1, no. 2, 2005, pp. 37\u201342.', url: 'http://www.jstor.org/stable/26227009' },
   { text: 'Owen, Taylor, and Olav Slaymaker. \u201cToward modeling regionally specific human security using GIS: case study Cambodia.\u201d AMBIO: A Journal of the Human Environment. vol. 34, no. 6, 2005, pp. 445-449.', url: 'https://doi.org/10.1579/0044-7447-34.6.445' },
   { text: 'Owen, Taylor. \u201cHuman Security \u2013 Conflict, Critique and Consensus: Colloquium Remarks and a Proposal for a Threshold-Based Definition.\u201d Security Dialogue. vol. 35, no. 3, 2004. Pp. 373-387.', url: 'https://doi.org/10.1177/0967010604047555' },
-  { text: 'Owen, Taylor. \u201cHuman Security: A New View of Cambodian Vulnerability.\u201d Cambodia Development Review, vol. 7, no. 2, 2003, pp. 9-16.', url: 'https://www.cdri.org.kh/publication-page-old/pub/cdr/2003/cdr03-2.pdf' },
+  { text: 'Owen, Taylor. \u201cHuman Security: A New View of Cambodian Vulnerability.\u201d Cambodia Development Review, vol. 7, no. 2, 2003, pp. 9-16.', url: 'https://cdri.org.kh/storage/pdf/cdr03-2e-3_1618198553.pdf' },
 ]
 
 const journalArticlesNonPeerReviewed = [
@@ -125,13 +125,13 @@ const journalArticlesNonPeerReviewed = [
   { text: 'Owen, Taylor, and Ben Kiernan. \u201cRoots of U.S. Troubles in Afghanistan: Civilian Bombing Casualties and the Cambodian Precedent.\u201d The Asia Pacific Journal. Vol. 8, issue 26, no. 4, 2010.', url: 'https://apjjf.org/-Taylor-Owen/3380/article.html' },
   { text: 'Owen, Taylor, and Ben Kiernan. \u201cBombs over Cambodia: New Light on US Air War.\u201d The Asia Pacific Journal. Vol. 5, issue 5, 2007.', url: 'https://apjjf.org/-Ben-Kiernan/2420/article.pdf' },
   { text: 'Burgess, Peter J., and Taylor Owen. \u201cEditors\u2019 Note.\u201d Introduction to \u201cSpecial Section: What is \u2018Human Security\u2019?\u201d edited by Peter J. Owen and Taylor Owen. Security Dialogue. Vol. 35, no. 3, 2004, pp. 345-346.', url: 'http://journals.sagepub.com/doi/pdf/10.1177/0967010604047569' },
-  { text: 'Owen, Taylor. \u201cChallenges and Opportunities for Defining and Measuring Human Security.\u201d Disarmament Forum. No. 3, 2004, pp. 15-24.', url: 'https://www.peacepalacelibrary.nl/ebooks/files/UNIDIR_pdf-art2138.pdf' },
-  { text: 'Owen, Taylor. \u201cMeasuring Human Security: Overcoming the Paradox.\u201d Human Security Bulletin. Vol. 2, no. 3, 2003.', url: 'http://www.taylorowen.com/Articles/2003_Paradox.pdf' },
-  { text: 'Owen, Taylor. \u201cBody Count: Rationale and Methodologies for Measuring Human Security.\u201d Human Security Bulletin. Vol. 1, no. 3, 2002.', url: 'http://www.taylorowen.com/Articles/2002_%20Body%20Count.pdf' },
+  { text: 'Owen, Taylor. \u201cChallenges and Opportunities for Defining and Measuring Human Security.\u201d Disarmament Forum. No. 3, 2004, pp. 15-24.', url: 'https://www.prio.org/publications/500' },
+  { text: 'Owen, Taylor. \u201cMeasuring Human Security: Overcoming the Paradox.\u201d Human Security Bulletin. Vol. 2, no. 3, 2003.' },
+  { text: 'Owen, Taylor. \u201cBody Count: Rationale and Methodologies for Measuring Human Security.\u201d Human Security Bulletin. Vol. 1, no. 3, 2002.' },
 ]
 
 const reports = [
-  { text: '\u201cMis- and disinformation During the 2021 Canadian Federal Election.\u201d Media Ecosystem Observatory. Aengus Bridgman, Mathieu Lavigne, Melissa Baker, Thomas Bergeron, Danielle Bohonos, Anthony Burton, Katharine McCoy, Mackenzie Hart, Robert Hiltz, Rupinder Liddar, Pangying Peng, Christopher Ross, Jaclyn Victor, Taylor Owen, Peter Loewen. March 31, 2022.', url: 'https://www.mediatechdemocracy.com/all-work/mis-and-disinformation-during-the-2021-canadian-federal-election' },
+  { text: '\u201cMis- and disinformation During the 2021 Canadian Federal Election.\u201d Media Ecosystem Observatory. Aengus Bridgman, Mathieu Lavigne, Melissa Baker, Thomas Bergeron, Danielle Bohonos, Anthony Burton, Katharine McCoy, Mackenzie Hart, Robert Hiltz, Rupinder Liddar, Pangying Peng, Christopher Ross, Jaclyn Victor, Taylor Owen, Peter Loewen. March 31, 2022.', url: 'https://mediatechdemocracy.com/en/publications/federal-election-misinfo_2022/' },
   { text: 'Lessons in Resilience: Canada\u2019s Digital Media Ecosystem and the 2019 Election. Digital Democracy Project. May 2020.', url: 'https://ppforum.ca/articles/lessons-in-resilience-canadas-digital-media-ecosystem-and-the-2019-election/' },
   { text: '\u201cUnderstanding vaccine hesitancy in Canada: attitudes, beliefs, and the information ecosystem.\u201d Media Ecosystem Observatory. December 23, 2020.', url: 'https://files.cargocollective.com/c745315/meo_vaccine_hesistancy.pdf' },
   { text: '\u201cThe causes and consequences of COVID-19 misperceptions: understanding the role of news and social media.\u201d Report, Harvard Kennedy School, Misinformation Review. With Aengus Bridgman, Eric Merkley, Lisa Teichmann, Oleg Zhilin, Derek Ruths, Peter John Loewen. June 18, 2020.', url: 'https://misinforeview.hks.harvard.edu/article/the-causes-and-consequences-of-covid-19-misperceptions-understanding-the-role-of-news-and-social-media/' },
@@ -141,19 +141,19 @@ const reports = [
   { text: '\u201cEvaluation Questions to Assess a Digital Contact Tracing/Exposure Notification Application.\u201d Taylor Owen, Derek Ruths, Peter John Loewen, Stephanie Cairns, Sta Kuzviwanza, Sara Parker, Sonja Solomun. June 2020.', url: 'https://mediatechdemocracy.com/en/publications/contact-tracing-evaluation-questions_2020/' },
   { text: '\u201cThe Differences Between Contact Tracing and Exposure Notification.\u201d Taylor Owen, Derek Ruths, Peter John Loewen, Stephanie Cairns, Sta Kuzviwanza, Sara Parker, Sonja Solomun. June 2020.', url: 'https://mediatechdemocracy.com/en/publications/contact-tracing-vs-exposure-notification_2020/' },
   { text: 'The Case for Platform Governance. The Centre for International Governance Innovation. November 4, 2019.', url: 'https://www.cigionline.org/publications/case-platform-governance/' },
-  { text: 'Bell, Emily and Taylor Owen, with Peter Brown, Codi Hauka and Nushin Rashidian. The Platform Press: How Silicon Valley Reengineered Journalism. The Tow Center for Digital Journalism, Columbia University. 2017.', url: 'http://towcenter.org/wp-content/uploads/2017/04/The_Platform_Press_Tow_Report_2017.pdf' },
-  { text: 'The Shattered Mirror: News, Democracy and Trust in the Digital Age. The Public Policy Forum. 2016.', url: 'https://shatteredmirror.ca/wp-content/uploads/theShatteredMirror.pdf' },
-  { text: 'Aronson-Rath, Raney, Milward, James, Owen, Taylor and Fergus Pitt. Virtual Reality Journalism. The Tow Centre for Digital Journalism, Columbia University. 2015.', url: 'https://towcenter.gitbooks.io/virtual-reality-journalism/content' },
-  { text: 'Cooper, Ann and Taylor Owen, editors. The New Global Journalism: Foreign Correspondence in Transition, The Tow Center for Digital Journalism, Columbia University. 2014.', url: 'http://towcenter.org/wp-content/uploads/2014/09/The-New-Global-Journalism-1.pdf' },
+  { text: 'Bell, Emily and Taylor Owen, with Peter Brown, Codi Hauka and Nushin Rashidian. The Platform Press: How Silicon Valley Reengineered Journalism. The Tow Center for Digital Journalism, Columbia University. 2017.', url: 'https://www.cjr.org/tow_center_reports/platform-press-how-silicon-valley-reengineered-journalism.php' },
+  { text: 'The Shattered Mirror: News, Democracy and Trust in the Digital Age. The Public Policy Forum. 2016.', url: 'https://ppforum.ca/publications/shattered-mirror-news-democracy-trust-digital-age/' },
+  { text: 'Aronson-Rath, Raney, Milward, James, Owen, Taylor and Fergus Pitt. Virtual Reality Journalism. The Tow Centre for Digital Journalism, Columbia University. 2015.', url: 'https://www.cjr.org/tow_center_reports/virtual_reality_journalism.php' },
+  { text: 'Cooper, Ann and Taylor Owen, editors. The New Global Journalism: Foreign Correspondence in Transition, The Tow Center for Digital Journalism, Columbia University. 2014.', url: 'https://www.cjr.org/tow_center_reports/the_new_global_journalism.php' },
   { text: 'Owen, Taylor. Media, Technology and Intelligence. The Canadian Security and Intelligence Service (CSIS), 2013.' },
-  { text: 'Owen, Taylor. Disruption: Foreign Policy in a Networked World. Pierre Elliott Trudeau Foundation Position Paper, 2012.', url: 'http://www.trudeaufoundation.ca/sites/default/files/canada_in_the_world%E2%80%93en.pdf' },
-  { text: 'Owen, Taylor, and Alexandre Grigsby. In Transit: Gangs and Criminal Networks in Guyana. A Working Paper of the Small Arms Survey, Geneva. 2012.', url: 'http://www.smallarmssurvey.org/fileadmin/docs/F-Working-papers/SAS-WP11-Guyana.pdf' },
+  { text: 'Owen, Taylor. Disruption: Foreign Policy in a Networked World. Pierre Elliott Trudeau Foundation Position Paper, 2012.' },
+  { text: 'Owen, Taylor, and Alexandre Grigsby. In Transit: Gangs and Criminal Networks in Guyana. A Working Paper of the Small Arms Survey, Geneva. 2012.', url: 'https://www.smallarmssurvey.org/resource/transit-gangs-and-criminal-networks-guyana-working-paper-11' },
   { text: 'Owen, Taylor, and Rudyard Griffiths. The People\u2019s Debates: A Report on Canada\u2019s Televised Election Debates. Aurea Foundation, 2011.' },
   { text: 'Owen, Taylor, and Emily Paddon. The Challenges of Integrated Peacebuilding in Afghanistan. Report for the Canada Department of Foreign Affairs and International Trade, 2009.' },
-  { text: 'Owen, Taylor. The Uncertain Future of Human Security in the UN. UNESCO Working Paper, Oxford. Blackwell Publishing, 2008.', url: 'https://doi.org/10.1111/j.1468-2451.2008.00629' },
+  { text: 'Owen, Taylor. The Uncertain Future of Human Security in the UN. UNESCO Working Paper, Oxford. Blackwell Publishing, 2008.', url: 'https://doi.org/10.1111/j.1468-2451.2008.00629.x' },
   { text: 'Travers, Patrick, and Taylor Owen. Peacebuilding While Peacemaking: The Merits of a 3D Approach in Afghanistan. UBC Centre for International Relations Security and Defense Forum Working Paper, no. 3, 2007.', url: 'https://www.academia.edu/148897/Peacebuilding_While_Peacemaking_The_Merits_of_a_3D_Approach_in_Afghanistan' },
-  { text: 'Jackson, Thomas, Marsh, Nicholas, Owen, Taylor and Anne Thurin. Who Takes the Bullet? The Impact of Small Arms Violence. Norwegian Church Aid. 2005.', url: 'https://www.kirkensnodhjelp.no/contentassets/c1403acd5da84d39a120090004899173/2005/who-takes-the-bullet.pdf' },
-  { text: 'Owen, Taylor, and Aldo Benini. Human Security in Cambodia: A Statistical Analysis of Large-Sample Sub-National Vulnerability Data. The Centre for the Study of Civil War at the International Peace Research Institute, Oslo, 2004.', url: 'https://www.gichd.org/fileadmin/GICHD-resources/rec-documents/CambodiaOwenBeniniSummaryWithMap040419.pdf' },
+  { text: 'Jackson, Thomas, Marsh, Nicholas, Owen, Taylor and Anne Thurin. Who Takes the Bullet? The Impact of Small Arms Violence. Norwegian Church Aid. 2005.', url: 'https://www.prio.org/publications/3273' },
+  { text: 'Owen, Taylor, and Aldo Benini. Human Security in Cambodia: A Statistical Analysis of Large-Sample Sub-National Vulnerability Data. The Centre for the Study of Civil War at the International Peace Research Institute, Oslo, 2004.', url: 'https://commons.lib.jmu.edu/cisr-globalcwd/1138/' },
   { text: 'Owen, Taylor, Kathryn Furlong, and Nils Petter Gleditsch. Codebook for the shared river basin GIS and database. The Centre for the Study of Civil War at the International Peace Research Institute. Oslo, 2004.', url: 'https://files.prio.org/files/projects/Codebook%20for%20The%20Shared%20River%20Basin%20GIS%20and%20Database.pdf' },
 ]
 
@@ -275,11 +275,15 @@ export default function WritingPage() {
           <div style={{ display: 'flex', flexDirection: 'column' }}>
             <h3 style={{ fontSize: '13px', textTransform: 'uppercase', letterSpacing: '0.08em', color: 'var(--color-text-secondary)', marginBottom: '8px', marginTop: '8px' }}>Peer Reviewed</h3>
             {journalArticlesPeerReviewed.map((item, i) => (
-              <a key={i} href={item.url} target="_blank" rel="noopener noreferrer" style={linkItemStyle}>{renderCitation(item.text)}</a>
+              'url' in item && item.url
+                ? <a key={i} href={item.url} target="_blank" rel="noopener noreferrer" style={linkItemStyle}>{renderCitation(item.text)}</a>
+                : <p key={i} style={itemStyle}>{renderCitation(item.text)}</p>
             ))}
             <h3 style={{ fontSize: '13px', textTransform: 'uppercase', letterSpacing: '0.08em', color: 'var(--color-text-secondary)', marginBottom: '8px', marginTop: '24px' }}>Non-Peer Reviewed</h3>
             {journalArticlesNonPeerReviewed.map((item, i) => (
-              <a key={i} href={item.url} target="_blank" rel="noopener noreferrer" style={linkItemStyle}>{renderCitation(item.text)}</a>
+              'url' in item && item.url
+                ? <a key={i} href={item.url} target="_blank" rel="noopener noreferrer" style={linkItemStyle}>{renderCitation(item.text)}</a>
+                : <p key={i} style={itemStyle}>{renderCitation(item.text)}</p>
             ))}
           </div>
         )

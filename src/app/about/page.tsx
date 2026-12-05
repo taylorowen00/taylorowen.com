@@ -21,7 +21,7 @@ export default function AboutPage() {
             </h2>
             <p style={{ fontSize: '17px', lineHeight: 1.8, marginBottom: '48px' }}>
               Taylor Owen is the Beaverbrook Chair in Media, Ethics and Communications and the founding Director of{' '}
-              <a href="https://www.mediatechdemocracy.com/" target="_blank" rel="noopener noreferrer">
+              <a href="https://mediatechdemocracy.com/en/" target="_blank" rel="noopener noreferrer">
                 The Centre for Media, Technology and Democracy
               </a>{' '}
               at McGill University and the host of the Globe and Mail&rsquo;s{' '}
@@ -44,7 +44,7 @@ export default function AboutPage() {
             <div style={{ fontSize: '16px', lineHeight: 1.8 }}>
               <p style={{ marginBottom: '16px' }}>
                 Taylor Owen is the Beaverbrook Chair in Media, Ethics and Communications, the founding Director of{' '}
-                <a href="https://www.mediatechdemocracy.com/" target="_blank" rel="noopener noreferrer">
+                <a href="https://mediatechdemocracy.com/en/" target="_blank" rel="noopener noreferrer">
                   The Centre for Media, Technology and Democracy
                 </a>
                 , the Principal Investigator of{' '}
