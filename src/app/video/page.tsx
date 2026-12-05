@@ -7,6 +7,15 @@ type Video =
   | { src: string; poster: string; title: string }
 
 const videos: Video[] = [
+  { id: 'rTCXS_D1Hdk', title: 'The New AI Moment We\u2019re In (The Decibel)' },
+  { id: 'FDiva6bQZT0', title: 'Taylor Lorenz on the Dark Money Buying Your Social Feed' },
+  { id: 'pUjolKX4Ps0', title: 'Why Does AI Sound So Much Like Religion? (Greg Epstein)' },
+  { id: 'y35V5ACMfS4', title: 'Demis Hassabis Wanted to Solve Intelligence. Then Came ChatGPT. (Sebastian Mallaby)' },
+  { id: 'GJo6oWrTTmc', title: 'Can You Really Teach a Robot Empathy? This Roboticist Says Yes. (Angelica Lim)' },
+  { id: 'tDc6BgubrGk', title: 'Age Gates & AI: Minister Marc Miller on The Safe Social Media Act' },
+  { id: 'IpH9L3QfkMw', title: 'Canada\u2019s AI Minister to Big Tech: \u2018We Won\u2019t Be a Digital Colony\u2019 (Evan Solomon)' },
+  { id: 'tcM1MZvnC1A', title: 'We Can Now Bet on Almost Anything. Should We? (James Surowiecki)' },
+  { id: '1q0cfKnPups', title: 'Social Media Bans Are Wildly Popular. They Might Also Be a Mistake. (Candice Odgers)' },
   { src: '/videos/power-and-politics-interview.mp4', poster: '/images/power-and-politics-interview.jpg', title: 'Canada Now Has an AI Adoption Strategy. It Still Needs a Governance One. (Power & Politics)' },
   { id: 'Xt3wQ6T9Hoo', title: 'Animals are Talking to Each Other. Can AI Help Us Understand Them? (Aza Raskin)' },
   { id: '8o3vBLdYEAY', title: 'Does 21st Century Politics Still Need Politicians? (H\u00e9l\u00e8ne Landemore & Peter MacLeod)' },

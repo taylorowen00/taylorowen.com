@@ -119,6 +119,14 @@ a .cite-title {
   }
   .about-photo {
     order: -1;
+    position: static !important;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    align-items: start;
+  }
+  .about-photo-secondary {
+    margin-top: 0 !important;
   }
   .podcast-grid {
     grid-template-columns: 1fr !important;

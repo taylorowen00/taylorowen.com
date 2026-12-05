@@ -64,7 +64,7 @@ export default function AboutPage() {
                 He was previously an Assistant Professor of Digital Media and Global Affairs at the University of British Columbia and the Research Director of Tow Center for Digital Journalism at the Columbia School of Journalism. His Doctorate is from the University of Oxford and he has been a Trudeau and Banting scholar, an Action Canada Fellow and received the 2016 Public Policy Forum Emerging Leader award.
               </p>
               <p>
-                He is the author of <em>Disruptive Power: The Crisis of the State in the Digital Age</em> (Oxford University Press, 2015) and the co-editor of <em>The World Won&rsquo;t Wait: Why Canada Needs to Rethink its Foreign Policies</em> (University of Toronto Press, 2015, with Roland Paris) and <em>Journalism After Snowden: The Future of the Free Press in the Surveillance State</em> (Columbia University Press, 2016, with Emily Bell).
+                He is the author of <em>Disruptive Power: The Crisis of the State in the Digital Age</em> (Oxford University Press, 2015) and the co-editor of <em>The World Won&rsquo;t Wait: Why Canada Needs to Rethink its Foreign Policies</em> (University of Toronto Press, 2015, with Roland Paris) and <em>Journalism After Snowden: The Future of the Free Press in the Surveillance State</em> (Columbia University Press, 2017, with Emily Bell).
               </p>
             </div>
           </div>
@@ -80,6 +80,18 @@ export default function AboutPage() {
                 width: '100%',
                 borderRadius: '4px',
                 display: 'block',
+              }}
+            />
+            <img
+              className="about-photo-secondary"
+              src="/images/podcast-studio.jpg"
+              alt="Taylor Owen at the microphone recording Machines Like Us"
+              loading="lazy"
+              style={{
+                width: '100%',
+                borderRadius: '4px',
+                display: 'block',
+                marginTop: '20px',
               }}
             />
           </div>

@@ -1,3 +1,9 @@
+# Retired placeholder pages
+/podcasts /podcast 301
+/podcasts/ /podcast 301
+/research /writing 301
+/research/ /writing 301
+
 # Legacy URLs from the previous WordPress/Squarespace sites
 /3d-peacebuilding-in-afghanistan-2 /blog 301
 /3d-peacebuilding-in-afghanistan-2/ /blog 301
@@ -257,8 +263,8 @@
 /sunday-morning-prep/ /blog 301
 /sunday-morning-scrap-a-preview /blog 301
 /sunday-morning-scrap-a-preview/ /blog 301
-/the-big-tech-podcast /podcasts 301
-/the-big-tech-podcast/ /podcasts 301
+/the-big-tech-podcast /podcast 301
+/the-big-tech-podcast/ /podcast 301
 /the-bill-factor /blog 301
 /the-bill-factor/ /blog 301
 /the-canadian-primariessort-of /blog 301
@@ -279,8 +285,8 @@
 /the-munk-debates-henry-kissinger-and-polite-company/ /blog 301
 /the-not-so-special-relationship /blog 301
 /the-not-so-special-relationship/ /blog 301
-/the-openglobal-show-1 /podcasts 301
-/the-openglobal-show-1/ /podcasts 301
+/the-openglobal-show-1 /podcast 301
+/the-openglobal-show-1/ /podcast 301
 /the-platform-press /writing 301
 /the-platform-press/ /writing 301
 /the-promise-and-peril-of-digital-diplomacy /s/The-promise-and-peril-of-digital-diplomacy.pdf 301
