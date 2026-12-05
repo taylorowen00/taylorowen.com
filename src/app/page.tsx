@@ -25,7 +25,7 @@ export default function Home() {
             marginTop: '24px',
             lineHeight: 1.7,
           }}>
-            Beaverbrook Chair in Media, Ethics and Communication at McGill University. Founding Director of the{' '}
+            Beaverbrook Chair in Media, Ethics and Communications at McGill University. Founding Director of the{' '}
             <a href="https://www.mediatechdemocracy.com/" target="_blank" rel="noopener noreferrer">
               Centre for Media, Technology and Democracy
             </a>

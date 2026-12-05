@@ -13,7 +13,7 @@ export default function Footer() {
         color: 'var(--color-text-secondary)',
       }}>
         <span>&copy; {new Date().getFullYear()} Taylor Owen</span>
-        <span>Beaverbrook Chair in Media, Ethics and Communication, McGill University</span>
+        <span>Beaverbrook Chair in Media, Ethics and Communications, McGill University</span>
       </div>
     </footer>
   )
