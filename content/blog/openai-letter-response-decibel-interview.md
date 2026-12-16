@@ -10,7 +10,7 @@ First, a follow-up to the policy memo I circulated earlier this week by Helen Ha
 
 The company now admits its previous safety threshold was wrong. It disclosed that the shooter created a second account that its systems failed to detect. And every commitment it made is voluntary, unenforceable, and applies to one company. Canadians also use Gemini, Copilot, Meta AI, Grok. None of those companies were in the room. A regulatory framework is the only way to establish consistent obligations across the market.
 
-[Response to OpenAI's Letter to Minister Solomon](https://static1.squarespace.com/static/5ea874746663b45e14a384a4/t/69a1da682cfbae56471474ff/1772214888682/Response+to+OpenAI's+Letter+to+Minister+Solomun+-+Taylor+Owen.pdf)
+[Response to OpenAI's Letter to Minister Solomon](https://mediatechdemocracy.com/en/media/cmtd-press-scope-ai-chatbots-harms-act-2026)
 
 Second, I sat down with The Decibel to talk through some of the thornier dimensions of this that don't fit neatly into a memo. The privacy trade-offs involved in monitoring chatbot conversations. Why mandatory reporting to law enforcement can't be the whole answer. What a risk-based regulatory framework would actually look like. And why this government's AI adoption agenda depends on getting consumer safety right.
 
