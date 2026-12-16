@@ -3,6 +3,7 @@
 import { useState } from 'react'
 
 const recentArticles = [
+  { title: 'The Tumbler Ridge shooter\u2019s ChatGPT logs highlight the need for strong oversight', pub: 'The Globe and Mail', date: 'December 15, 2026', url: 'https://www.theglobeandmail.com/opinion/article-tumbler-ridge-shooters-chatgpt-logs-highlight-oversight-need/' },
   { title: 'Meta\u2019s huge settlement reveals the necessity and the limits of the courts in changing social media', pub: 'The Globe and Mail', date: 'August 28, 2026', url: 'https://www.theglobeandmail.com/opinion/article-meta-settlement-lawsuit-social-media-harms-facebook-instagram/' },
   { title: 'Canada may get the strongest digital online safety framework in the world', pub: 'The Globe and Mail', date: 'June 11, 2026', url: 'https://www.theglobeandmail.com/opinion/article-canada-may-get-the-strongest-digital-online-safety-framework-in-the/' },
   { title: 'A blanket ban won\'t solve social media\'s ills \u2013 but it can be an effective temporary tool', pub: 'The Globe and Mail', date: 'February 2, 2026', coauthor: 'Helen A. Hayes', url: 'https://www.theglobeandmail.com/opinion/article-social-media-children-ban-users-platforms/' },
